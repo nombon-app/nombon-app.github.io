@@ -42,10 +42,10 @@ h2{font-size:20px;margin:0 0 12px}
 ul{padding-left:20px;margin:8px 0}li{margin:6px 0}
 .small{font-size:13.5px;color:var(--muted)}
 a{color:var(--accentText)}
-.lang{display:flex;flex-wrap:wrap;gap:4px 10px;margin-left:auto;font-size:13px}.lang a{font-weight:600}.lang .cur{font-weight:800;color:#1C1D21}
+.lang{margin-left:auto;font:inherit;font-size:14px;font-weight:700;color:#1C1D21;background:#fff;border:1px solid #DADCE0;border-radius:999px;padding:6px 12px;min-height:36px;cursor:pointer}
 </style></head><body>
 
-<nav><strong>NomBon</strong><a href="datenschutz.html">Privacidade</a><a href="../impressum.html">Aviso legal (apenas em alemão)</a><span class="lang"><a href="../index.html?lang=de" hreflang="de" lang="de">DE</a><a href="../en/index.html" hreflang="en" lang="en">EN</a><a href="../es/index.html" hreflang="es" lang="es">ES</a><a href="../it/index.html" hreflang="it" lang="it">IT</a><a href="../fr/index.html" hreflang="fr" lang="fr">FR</a><a href="../nl/index.html" hreflang="nl" lang="nl">NL</a><span class="cur" aria-current="true">PT</span><a href="../pl/index.html" hreflang="pl" lang="pl">PL</a></span></nav>
+<nav><strong>NomBon</strong><a href="datenschutz.html">Privacidade</a><a href="../impressum.html">Aviso legal (apenas em alemão)</a><select class="lang" aria-label="Sprache / Language" onchange="if(this.value)location.href=this.value"><option value="../index.html?lang=de">Deutsch</option><option value="../en/index.html">English</option><option value="../es/index.html">Español</option><option value="../it/index.html">Italiano</option><option value="../fr/index.html">Français</option><option value="../nl/index.html">Nederlands</option><option value="" selected>Português</option><option value="../pl/index.html">Polski</option></select></nav>
 
 <div class="card">
   <div class="hero"><img src="../icon.png" alt=""><h1>NomBon</h1></div>
