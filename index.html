@@ -41,7 +41,7 @@ h2{font-size:20px;margin:0 0 12px}
 .lead{font-size:17px;color:var(--muted);margin:14px 0 0}
 .claim{margin:14px 0 0;font-weight:700;color:var(--accentText)}
 .btn{display:block;text-align:center;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;padding:13px 20px;border-radius:12px;font-size:16px}
-.btn+.btn{margin-top:8px}
+.btn+.btn{margin-top:8px}.btn.off{opacity:.55;cursor:default}
 .step{display:flex;gap:14px;margin:16px 0}
 .num{width:34px;height:34px;border-radius:17px;background:var(--accent);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;flex:none;margin-top:2px}
 .step b{display:block;font-size:16px}
@@ -63,7 +63,9 @@ a{color:var(--accentText)}
 <div class="card">
   <h2>📲 App holen – kostenlos</h2>
   <a class="btn" href="https://apps.apple.com/de/app/id6836046888" target="_blank" rel="noopener">🍏 Im App Store laden</a>
-  <a class="btn" href="https://play.google.com/store/apps/details?id=de.nombon.app" target="_blank" rel="noopener">🤖 Bei Google Play laden</a>
+  <!-- Android: sobald NomBon öffentlich bei Google Play ist, ANDROID_LIVE unten auf true setzen -->
+  <a class="btn" id="play" href="https://play.google.com/store/apps/details?id=de.nombon.app" target="_blank" rel="noopener">🤖 Bei Google Play laden</a>
+  <div class="btn off" id="play-soon">🤖 Android: bald bei Google Play</div>
   <p class="small" style="margin-top:10px">Fragen? <a href="mailto:kontakt@wemanage.de">kontakt@wemanage.de</a></p>
 </div>
 
@@ -92,4 +94,5 @@ a{color:var(--accentText)}
   <p>Kein Konto, keine Anmeldung. Eure Einkäufe bleiben auf eurem Handy. Nur das Bon-Foto geht kurz zum Auslesen an unseren Server und wird danach nicht gespeichert. Kein Tracking, keine Werbung.</p>
 </div>
 
+<script>var ANDROID_LIVE = false; document.getElementById(ANDROID_LIVE ? 'play-soon' : 'play').style.display = 'none';</script>
 </body></html>

@@ -34,7 +34,7 @@ h2{font-size:20px;margin:0 0 12px}
 .lead{font-size:17px;color:var(--muted);margin:14px 0 0}
 .claim{margin:14px 0 0;font-weight:700;color:var(--accentText)}
 .btn{display:block;text-align:center;background:var(--accent);color:#fff;font-weight:700;text-decoration:none;padding:13px 20px;border-radius:12px;font-size:16px}
-.btn+.btn{margin-top:8px}
+.btn+.btn{margin-top:8px}.btn.off{opacity:.55;cursor:default}
 .step{display:flex;gap:14px;margin:16px 0}
 .num{width:34px;height:34px;border-radius:17px;background:var(--accent);color:#fff;font-weight:800;display:flex;align-items:center;justify-content:center;flex:none;margin-top:2px}
 .step b{display:block;font-size:16px}
@@ -56,7 +56,9 @@ a{color:var(--accentText)}
 <div class="card">
   <h2>📲 Obtenir l'appli – gratuit</h2>
   <a class="btn" href="https://apps.apple.com/app/id6836046888" target="_blank" rel="noopener">🍏 Télécharger sur l'App Store</a>
-  <a class="btn" href="https://play.google.com/store/apps/details?id=de.nombon.app&hl=fr" target="_blank" rel="noopener">🤖 Disponible sur Google Play</a>
+  <!-- Android: sobald NomBon öffentlich bei Google Play ist, ANDROID_LIVE unten auf true setzen -->
+  <a class="btn" id="play" href="https://play.google.com/store/apps/details?id=de.nombon.app&hl=fr" target="_blank" rel="noopener">🤖 Disponible sur Google Play</a>
+  <div class="btn off" id="play-soon">🤖 Android : bientôt sur Google Play</div>
   <p class="small" style="margin-top:10px">Des questions ? <a href="mailto:kontakt@wemanage.de">kontakt@wemanage.de</a></p>
 </div>
 
@@ -85,4 +87,5 @@ a{color:var(--accentText)}
   <p>Pas de compte, pas d’inscription. Vos achats restent sur votre téléphone. Seule la photo du ticket est envoyée brièvement à notre serveur pour être lue, puis elle n’est pas conservée. Pas de suivi, pas de publicité.</p>
 </div>
 
+<script>var ANDROID_LIVE = false; document.getElementById(ANDROID_LIVE ? 'play-soon' : 'play').style.display = 'none';</script>
 </body></html>
