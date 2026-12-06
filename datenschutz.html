@@ -15,19 +15,23 @@
 <p>Rechtsgrundlage: Art. 6 Abs. 1 lit. f DSGVO (berechtigtes Interesse an einer besseren Erkennung; die Daten lassen keinen Rückschluss auf dich zu).</p>
 <h3>Strichcode scannen</h3>
 <p>Beim Korrigieren einer Zeile kannst du den Strichcode eines Produkts scannen. Dafür wird nur die Strichcode-Nummer direkt von deinem Handy an die freie Produktdatenbank Open Food Facts geschickt (bzw. an ihre Schwester-Datenbanken für Kosmetik, Haushalt und Tierfutter); zurück kommen Produktname, Packungsgröße und Nährwerte. Es wird kein Foto übertragen. Übernimmst du den Produktnamen, geht die Korrektur wie oben beschrieben zusammen mit der Strichcode-Nummer an unseren Server; der Server prüft die Nummer bei Open Food Facts. Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (du nutzt die Funktion). Das Kamerabild für den Scanner verarbeitet das Betriebssystem auf dem Gerät (Android: Google ML Kit über die Google-Play-Dienste, iOS: Apple VisionKit); es wird nicht an uns gesendet.</p>
+<h3>Bon-Zähler und NomBon Voll</h3>
+<p>Damit die kostenlosen Bons fair verteilt werden, erzeugt die App einen zufälligen Schlüssel, der nur auf deinem Handy liegt. Unser Server speichert davon nur eine Prüfsumme (SHA-256), aus der sich der Schlüssel nicht zurückrechnen lässt. Dazu speichert er: wann die Kennung angelegt und zuletzt genutzt wurde, wie viele Bons damit im jeweiligen Monat ausgewertet wurden und ob NomBon Voll freigeschaltet ist. Es gibt kein Konto und keinen Namen, keine E-Mail-Adresse und keine Einkaufsdaten dazu. Die ersten 12 Zeichen der Kennung zeigt die App unter Einstellungen ganz unten an.</p>
+<p>Kaufst du NomBon Voll, läuft die Bezahlung ausschließlich über Apple bzw. Google; Zahlungsdaten sehen wir nicht. Die App schickt uns die Kaufnummer des Stores (Apple: Transaktionsnummer, Google: Kauf-Token). Damit fragt unser Server bei Apple bzw. Google nach, ob der Kauf gültig ist, und speichert die Kaufnummer zusammen mit der Kennung, damit du den Kauf auf weiteren eigenen Geräten wiederherstellen kannst.</p>
+<p>Rechtsgrundlage: Art. 6 Abs. 1 lit. b DSGVO (Bereitstellung der Gratis-Bons und des gekauften Umfangs). Kennungen ohne Kauf, die 24 Monate nicht genutzt wurden, löschen wir samt Zählern; Kaufdaten bewahren wir auf, solange NomBon betrieben wird und gesetzliche Aufbewahrungspflichten bestehen.</p>
 <h2>5. Dienstleister</h2>
 <ul>
 <li><strong>Server:</strong> Supabase Inc., Rechenzentrum in Frankfurt am Main (EU), mit Vertrag zur Auftragsverarbeitung. Beim Senden werden technisch nötige Daten wie deine IP-Adresse kurz verarbeitet.</li>
 <li><strong>KI zum Auslesen der Fotos:</strong> OpenAI, L.L.C. (USA), über die Programmierschnittstelle. Die Daten werden laut OpenAI über diese Schnittstelle nicht zum Training verwendet; wir haben die Speicherung der Anfragen abgeschaltet. Die Übermittlung in die USA erfolgt auf Grundlage von Standardvertragsklauseln (Art. 46 DSGVO).</li>
 <li><strong>KI für das Kürzel-Wörterbuch (nur Text):</strong> Anthropic PBC (USA), Modell Claude, über die Programmierschnittstelle. Die Daten werden laut Anthropic nicht zum Training verwendet. Grundlage ebenfalls Standardvertragsklauseln.</li>
-<li><strong>App-Bereitstellung und Updates:</strong> Expo (650 Industries, Inc.), sowie Apple App Store und Google Play.</li>
+<li><strong>App-Bereitstellung, Updates und Käufe:</strong> Expo (650 Industries, Inc.), sowie Apple App Store und Google Play (auch Abwicklung und Prüfung von Käufen).</li>
 <li><strong>Diese Webseite:</strong> GitHub Pages (GitHub, Inc.).</li>
 <li><strong>Produktdatenbank:</strong> Open Food Facts (gemeinnütziger Verein, Frankreich, EU). Beim Nachschlagen eines Strichcodes werden die Nummer und technisch nötige Daten wie deine IP-Adresse übertragen.</li>
 </ul>
 <h2>6. Berechtigungen</h2>
 <p>Kamera: nur zum Fotografieren deiner Bons und zum Scannen von Strichcodes. Fotos/Dateien: nur die Bilder bzw. PDFs, die du selbst auswählst.</p>
 <h2>7. Deine Rechte</h2>
-<p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Da wir keine Daten von dir speichern, betrifft das vor allem die kurze Verarbeitung beim Auslesen. Du kannst dich bei einer Datenschutz-Aufsichtsbehörde beschweren.</p>
+<p>Du hast das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Verarbeitung, Datenübertragbarkeit und Widerspruch. Zu dir gespeichert ist nur die anonyme Kennung mit Bon-Zähler und gegebenenfalls der Kaufnummer (siehe Abschnitt 4); ansonsten betrifft es vor allem die kurze Verarbeitung beim Auslesen. Für Auskunft oder Löschung schreib uns die Geräte-Kennung aus den Einstellungen an kontakt@wemanage.de. Du kannst dich bei einer Datenschutz-Aufsichtsbehörde beschweren.</p>
 <h2>8. Nährwerte</h2>
 <p>Die angezeigten Nährwerte sind grobe Schätzungen und keine Ernährungs- oder Gesundheitsberatung.</p>
 <p><small>Stand: 26.11.2026</small></p></div>

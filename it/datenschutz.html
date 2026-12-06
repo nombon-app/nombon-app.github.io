@@ -16,6 +16,10 @@
 <p>Base giuridica: art. 6, par. 1, lett. f GDPR (legittimo interesse a un riconoscimento migliore; i dati non permettono di risalire a te).</p>
 <h3>Scansione dei codici a barre</h3>
 <p>Quando correggi una riga puoi scansionare il codice a barre di un prodotto. Viene inviato solo il numero del codice, direttamente dal tuo telefono alla banca dati libera Open Food Facts (o alle banche dati sorelle per cosmetici, casa e cibo per animali); risponde con nome del prodotto, formato e valori nutrizionali. Nessuna foto viene trasmessa. Se accetti il nome, la correzione viene inviata al nostro server insieme al numero, come descritto sopra; il server verifica il numero presso Open Food Facts. Base giuridica: art. 6, par. 1, lett. b) GDPR (usi la funzione). L’immagine della fotocamera per lo scanner viene elaborata sul dispositivo dal sistema operativo (Android: Google ML Kit tramite i servizi Google Play, iOS: Apple VisionKit); non ci viene inviata.</p>
+<h3>Contatore degli scontrini e NomBon Completo</h3>
+<p>Per distribuire in modo equo gli scontrini gratuiti, l’app crea una chiave casuale che resta solo sul tuo telefono. Il nostro server ne salva soltanto una somma di controllo (SHA-256), dalla quale non è possibile risalire alla chiave. Salva inoltre quando questo identificativo è stato creato e usato l’ultima volta, quanti scontrini sono stati letti con esso in ogni mese e se NomBon Completo è attivo. Non ci sono account, né nome, indirizzo e-mail o dati sugli acquisti collegati. L’app mostra i primi 12 caratteri dell’identificativo in fondo alle Impostazioni.</p>
+<p>Se acquisti NomBon Completo, il pagamento avviene esclusivamente tramite Apple o Google; non vediamo i dati di pagamento. L’app ci invia il numero d’acquisto dello store (Apple: ID transazione, Google: token d’acquisto). Con esso il nostro server verifica presso Apple o Google che l’acquisto sia valido e salva il numero d’acquisto insieme all’identificativo, così potrai ripristinarlo sugli altri tuoi dispositivi.</p>
+<p>Base giuridica: art. 6, par. 1, lett. b) GDPR (fornitura degli scontrini gratuiti e di quanto acquistato). Gli identificativi senza acquisto non usati per 24 mesi vengono cancellati insieme ai contatori; i dati d’acquisto sono conservati finché NomBon è in funzione e sussistono obblighi legali di conservazione.</p>
 <h2>5. Fornitori di servizi</h2>
 <ul>
 <li><strong>Server:</strong> Supabase Inc., data center a Francoforte sul Meno (UE), con contratto di trattamento dei dati. Durante l’invio vengono trattati brevemente dati tecnicamente necessari come il tuo indirizzo IP.</li>
@@ -28,7 +32,7 @@
 <h2>6. Autorizzazioni</h2>
 <p>Fotocamera: solo per fotografare i tuoi scontrini e scansionare codici a barre. Foto/file: solo le immagini o i PDF che scegli tu.</p>
 <h2>7. I tuoi diritti</h2>
-<p>Hai diritto di accesso, rettifica, cancellazione, limitazione del trattamento, portabilità dei dati e opposizione. Poiché non conserviamo dati su di te, ciò riguarda soprattutto il breve trattamento durante la lettura. Puoi presentare reclamo a un’autorità di controllo per la protezione dei dati.</p>
+<p>Hai diritto di accesso, rettifica, cancellazione, limitazione del trattamento, portabilità dei dati e opposizione. Di te conserviamo solo l’identificativo anonimo con il contatore degli scontrini ed eventualmente il numero d’acquisto (vedi sezione 4); per il resto riguarda soprattutto il breve trattamento durante la lettura. Per accesso o cancellazione, inviaci l’identificativo del dispositivo che trovi nelle Impostazioni a kontakt@wemanage.de. Puoi presentare reclamo a un’autorità di controllo per la protezione dei dati.</p>
 <h2>8. Valori nutrizionali</h2>
 <p>I valori nutrizionali mostrati sono stime approssimative e non costituiscono una consulenza nutrizionale o sanitaria.</p>
 <p><small>Aggiornato al: 26.11.2026</small></p></div>

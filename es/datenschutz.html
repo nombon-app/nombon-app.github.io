@@ -16,6 +16,10 @@
 <p>Base jurídica: art. 6, apdo. 1, letra f del RGPD (interés legítimo en un mejor reconocimiento; los datos no permiten identificarte).</p>
 <h3>Escanear códigos de barras</h3>
 <p>Al corregir una línea puedes escanear el código de barras de un producto. Solo se envía el número del código directamente desde tu móvil a la base de datos libre Open Food Facts (o a sus bases hermanas de cosmética, hogar y comida para mascotas); devuelve nombre del producto, tamaño del envase y valores nutricionales. No se transmite ninguna foto. Si aceptas el nombre, la corrección se envía a nuestro servidor junto con el número, como se describe arriba; el servidor comprueba el número en Open Food Facts. Base jurídica: art. 6.1.b RGPD (usas la función). La imagen de la cámara para el escáner la procesa el sistema operativo en el dispositivo (Android: Google ML Kit a través de los servicios de Google Play, iOS: Apple VisionKit); no se nos envía.</p>
+<h3>Contador de tickets y NomBon Completo</h3>
+<p>Para repartir los tickets gratuitos de forma justa, la app crea una clave aleatoria que solo está en tu móvil. Nuestro servidor guarda únicamente una suma de comprobación (SHA-256), a partir de la cual no se puede recuperar la clave. Además guarda cuándo se creó y se usó por última vez este identificador, cuántos tickets se leyeron con él cada mes y si NomBon Completo está activado. No hay cuenta ni nombre, correo electrónico o datos de compras asociados. La app muestra los primeros 12 caracteres del identificador al final de Ajustes.</p>
+<p>Si compras NomBon Completo, el pago se realiza exclusivamente a través de Apple o Google; no vemos datos de pago. La app nos envía el número de compra de la tienda (Apple: ID de transacción, Google: token de compra). Con él, nuestro servidor consulta a Apple o Google si la compra es válida y guarda el número de compra junto con el identificador, para que puedas restaurarla en tus otros dispositivos.</p>
+<p>Base jurídica: art. 6.1.b RGPD (prestación de los tickets gratuitos y de lo comprado). Los identificadores sin compra que no se usen durante 24 meses se borran junto con sus contadores; los datos de compra se conservan mientras NomBon esté en funcionamiento y existan obligaciones legales de conservación.</p>
 <h2>5. Proveedores de servicios</h2>
 <ul>
 <li><strong>Servidor:</strong> Supabase Inc., centro de datos en Fráncfort del Meno (UE), con contrato de encargado del tratamiento. Al enviar, se tratan brevemente datos técnicamente necesarios, como tu dirección IP.</li>
@@ -28,7 +32,7 @@
 <h2>6. Permisos</h2>
 <p>Cámara: solo para fotografiar tus tickets y escanear códigos de barras. Fotos/archivos: solo las imágenes o PDF que tú elijas.</p>
 <h2>7. Tus derechos</h2>
-<p>Tienes derecho de acceso, rectificación, supresión, limitación del tratamiento, portabilidad de los datos y oposición. Como no guardamos datos tuyos, esto afecta sobre todo al breve tratamiento durante la lectura. Puedes presentar una reclamación ante una autoridad de protección de datos.</p>
+<p>Tienes derecho de acceso, rectificación, supresión, limitación del tratamiento, portabilidad de los datos y oposición. Lo único que guardamos sobre ti es el identificador anónimo con su contador de tickets y, en su caso, el número de compra (véase el apartado 4); por lo demás, afecta sobre todo al breve tratamiento durante la lectura. Para solicitar acceso o supresión, envíanos el identificador del dispositivo que aparece en Ajustes a kontakt@wemanage.de. Puedes presentar una reclamación ante una autoridad de protección de datos.</p>
 <h2>8. Valores nutricionales</h2>
 <p>Los valores nutricionales mostrados son estimaciones aproximadas y no constituyen asesoramiento nutricional ni sanitario.</p>
 <p><small>Fecha: 26.11.2026</small></p></div>

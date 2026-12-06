@@ -16,6 +16,10 @@
 <p>Podstawa prawna: art. 6 ust. 1 lit. f RODO (prawnie uzasadniony interes w lepszym rozpoznawaniu; dane nie pozwalają na wyciągnięcie wniosków o tobie).</p>
 <h3>Skanowanie kodów kreskowych</h3>
 <p>Poprawiając pozycję, możesz zeskanować kod kreskowy produktu. Z telefonu bezpośrednio do wolnej bazy produktów Open Food Facts (lub jej baz siostrzanych dla kosmetyków, chemii i karmy dla zwierząt) wysyłany jest tylko numer kodu; zwraca ona nazwę produktu, wielkość opakowania i wartości odżywcze. Żadne zdjęcie nie jest przesyłane. Jeśli przyjmiesz nazwę, poprawka trafia na nasz serwer razem z numerem, jak opisano wyżej; serwer sprawdza numer w Open Food Facts. Podstawa prawna: art. 6 ust. 1 lit. b RODO (korzystasz z funkcji). Obraz z aparatu dla skanera przetwarza system operacyjny na urządzeniu (Android: Google ML Kit przez usługi Google Play, iOS: Apple VisionKit); nie jest wysyłany do nas.</p>
+<h3>Licznik paragonów i NomBon Pełny</h3>
+<p>Aby sprawiedliwie rozdzielać darmowe paragony, aplikacja tworzy losowy klucz, który jest przechowywany tylko na twoim telefonie. Nasz serwer zapisuje wyłącznie jego sumę kontrolną (SHA-256), z której nie da się odtworzyć klucza. Zapisuje też, kiedy ten identyfikator utworzono i ostatnio użyto, ile paragonów odczytano z nim w danym miesiącu oraz czy NomBon Pełny jest odblokowany. Nie ma konta ani przypisanego imienia, adresu e-mail czy danych o zakupach. Pierwsze 12 znaków identyfikatora aplikacja pokazuje na samym dole Ustawień.</p>
+<p>Jeśli kupisz NomBon Pełny, płatność odbywa się wyłącznie przez Apple lub Google; nie widzimy danych płatniczych. Aplikacja przesyła nam numer zakupu ze sklepu (Apple: identyfikator transakcji, Google: token zakupu). Nasz serwer sprawdza za jego pomocą w Apple lub Google, czy zakup jest ważny, i zapisuje numer zakupu razem z identyfikatorem, aby można było przywrócić zakup na innych twoich urządzeniach.</p>
+<p>Podstawa prawna: art. 6 ust. 1 lit. b RODO (udostępnienie darmowych paragonów i zakupionego zakresu). Identyfikatory bez zakupu, nieużywane przez 24 miesiące, usuwamy wraz z licznikami; dane zakupu przechowujemy, dopóki NomBon działa i obowiązują ustawowe okresy przechowywania.</p>
 <h2>5. Dostawcy usług</h2>
 <ul>
 <li><strong>Serwer:</strong> Supabase Inc., centrum danych we Frankfurcie nad Menem (UE), z umową powierzenia przetwarzania danych. Podczas wysyłania krótko przetwarzane są niezbędne technicznie dane, takie jak twój adres IP.</li>
@@ -28,7 +32,7 @@
 <h2>6. Uprawnienia</h2>
 <p>Aparat: tylko do fotografowania paragonów i skanowania kodów kreskowych. Zdjęcia/pliki: tylko obrazy lub PDF-y, które sam wybierzesz.</p>
 <h2>7. Twoje prawa</h2>
-<p>Masz prawo dostępu, sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia danych oraz sprzeciwu. Ponieważ nie przechowujemy twoich danych, dotyczy to głównie krótkiego przetwarzania podczas odczytu. Możesz złożyć skargę do organu nadzorczego ds. ochrony danych.</p>
+<p>Masz prawo dostępu, sprostowania, usunięcia, ograniczenia przetwarzania, przenoszenia danych oraz sprzeciwu. Na twój temat przechowujemy tylko anonimowy identyfikator z licznikiem paragonów i ewentualnie numer zakupu (zob. punkt 4); poza tym dotyczy to głównie krótkiego przetwarzania podczas odczytu. W sprawie dostępu lub usunięcia wyślij nam identyfikator urządzenia z Ustawień na adres kontakt@wemanage.de. Możesz złożyć skargę do organu nadzorczego ds. ochrony danych.</p>
 <h2>8. Wartości odżywcze</h2>
 <p>Wyświetlane wartości odżywcze to przybliżone szacunki i nie stanowią porady żywieniowej ani zdrowotnej.</p>
 <p><small>Stan na: 26.11.2026</small></p></div>

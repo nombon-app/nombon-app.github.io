@@ -16,6 +16,10 @@
 <p>Legal basis: Art. 6(1)(f) GDPR (legitimate interest in better recognition; the data does not allow any conclusions about you).</p>
 <h3>Scanning barcodes</h3>
 <p>When correcting a line you can scan a product’s barcode. Only the barcode number is sent directly from your phone to the free product database Open Food Facts (or its sister databases for cosmetics, household products and pet food); it returns the product name, pack size and nutritional values. No photo is transmitted. If you accept the product name, the correction is sent to our server together with the barcode number as described above; the server checks the number with Open Food Facts. Legal basis: Art. 6(1)(b) GDPR (you use the feature). The camera image for the scanner is processed on the device by the operating system (Android: Google ML Kit via Google Play services, iOS: Apple VisionKit); it is not sent to us.</p>
+<h3>Receipt counter and NomBon Full</h3>
+<p>To share the free receipts fairly, the app creates a random key that stays only on your phone. Our server stores only a checksum of it (SHA-256), from which the key cannot be recovered. It also stores when this ID was created and last used, how many receipts were read with it in each month, and whether NomBon Full is unlocked. There is no account and no name, email address or shopping data attached to it. The app shows the first 12 characters of the ID at the very bottom of Settings.</p>
+<p>If you buy NomBon Full, payment is handled entirely by Apple or Google; we never see payment details. The app sends us the store's purchase number (Apple: transaction ID, Google: purchase token). Our server uses it to ask Apple or Google whether the purchase is valid and stores the purchase number together with the ID, so you can restore the purchase on your other devices.</p>
+<p>Legal basis: Art. 6(1)(b) GDPR (providing the free receipts and what you purchased). IDs without a purchase that have not been used for 24 months are deleted together with their counters; purchase data is kept as long as NomBon is operated and statutory retention periods apply.</p>
 <h2>5. Service providers</h2>
 <ul>
 <li><strong>Server:</strong> Supabase Inc., data centre in Frankfurt am Main (EU), with a data processing agreement. When sending, technically necessary data such as your IP address is processed briefly.</li>
@@ -28,7 +32,7 @@
 <h2>6. Permissions</h2>
 <p>Camera: only to photograph your receipts and scan barcodes. Photos/files: only the images or PDFs you choose yourself.</p>
 <h2>7. Your rights</h2>
-<p>You have the right of access, rectification, erasure, restriction of processing, data portability and objection. Since we store no data about you, this mainly concerns the brief processing when a receipt is read. You can lodge a complaint with a data protection supervisory authority.</p>
+<p>You have the right of access, rectification, erasure, restriction of processing, data portability and objection. The only thing stored about you is the anonymous ID with its receipt counter and, if applicable, the purchase number (see section 4); otherwise this mainly concerns the brief processing when a receipt is read. For access or erasure, send us the device ID from Settings at kontakt@wemanage.de. You can lodge a complaint with a data protection supervisory authority.</p>
 <h2>8. Nutrition values</h2>
 <p>The nutrition values shown are rough estimates and not nutritional or health advice.</p>
 <p><small>As of: 26 Nov 2026</small></p></div>

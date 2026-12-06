@@ -16,6 +16,10 @@
 <p>Base jurídica: art. 6.º, n.º 1, alínea f) do RGPD (interesse legítimo num melhor reconhecimento; os dados não permitem tirar conclusões sobre si).</p>
 <h3>Ler códigos de barras</h3>
 <p>Ao corrigir uma linha podes ler o código de barras de um produto. Só o número do código é enviado diretamente do teu telemóvel para a base de dados livre Open Food Facts (ou as bases irmãs de cosmética, casa e comida para animais); esta devolve o nome do produto, o tamanho da embalagem e os valores nutricionais. Nenhuma foto é transmitida. Se aceitares o nome, a correção vai para o nosso servidor juntamente com o número, como descrito acima; o servidor verifica o número na Open Food Facts. Base jurídica: art. 6.º, n.º 1, al. b) do RGPD (usas a função). A imagem da câmara para o leitor é processada no dispositivo pelo sistema operativo (Android: Google ML Kit através dos serviços Google Play, iOS: Apple VisionKit); não nos é enviada.</p>
+<h3>Contador de talões e NomBon Completo</h3>
+<p>Para distribuir os talões gratuitos de forma justa, a app cria uma chave aleatória que fica apenas no teu telemóvel. O nosso servidor guarda apenas uma soma de verificação (SHA-256), a partir da qual não é possível recuperar a chave. Guarda ainda quando este identificador foi criado e usado pela última vez, quantos talões foram lidos com ele em cada mês e se o NomBon Completo está ativo. Não há conta, nem nome, endereço de e-mail ou dados de compras associados. A app mostra os primeiros 12 caracteres do identificador no fundo das Definições.</p>
+<p>Se comprares o NomBon Completo, o pagamento é feito exclusivamente através da Apple ou da Google; não vemos dados de pagamento. A app envia-nos o número de compra da loja (Apple: ID da transação, Google: token de compra). Com ele, o nosso servidor verifica junto da Apple ou da Google se a compra é válida e guarda o número de compra juntamente com o identificador, para que possas restaurar a compra nos teus outros dispositivos.</p>
+<p>Fundamento jurídico: art. 6.º, n.º 1, alínea b), do RGPD (disponibilização dos talões gratuitos e do que foi comprado). Os identificadores sem compra que não sejam usados durante 24 meses são apagados juntamente com os contadores; os dados de compra são conservados enquanto o NomBon estiver em funcionamento e existirem obrigações legais de conservação.</p>
 <h2>5. Prestadores de serviços</h2>
 <ul>
 <li><strong>Servidor:</strong> Supabase Inc., centro de dados em Frankfurt am Main (UE), com contrato de subcontratação. No envio, são tratados brevemente dados tecnicamente necessários, como o seu endereço IP.</li>
@@ -28,7 +32,7 @@
 <h2>6. Permissões</h2>
 <p>Câmara: só para fotografar os teus talões e ler códigos de barras. Fotos/ficheiros: só as imagens ou PDF que tu escolhes.</p>
 <h2>7. Os seus direitos</h2>
-<p>Tem direito de acesso, retificação, apagamento, limitação do tratamento, portabilidade dos dados e oposição. Como não guardamos dados seus, isto diz respeito sobretudo ao breve tratamento durante a leitura. Pode apresentar reclamação a uma autoridade de controlo da proteção de dados.</p>
+<p>Tem direito de acesso, retificação, apagamento, limitação do tratamento, portabilidade dos dados e oposição. Sobre si guardamos apenas o identificador anónimo com o contador de talões e, se for o caso, o número de compra (ver secção 4); de resto, diz respeito sobretudo ao breve tratamento durante a leitura. Para pedir acesso ou apagamento, envie-nos o identificador do dispositivo indicado nas Definições para kontakt@wemanage.de. Pode apresentar reclamação a uma autoridade de controlo de proteção de dados.</p>
 <h2>8. Valores nutricionais</h2>
 <p>Os valores nutricionais apresentados são estimativas aproximadas e não constituem aconselhamento nutricional ou de saúde.</p>
 <p><small>Data: 26.11.2026</small></p></div>
